@@ -3,15 +3,15 @@
 -arg -w
 -arg all
 
-Bitwise.v 
-BlanketImpl.v 
-Constants.v 
-DefaultedMethod.v 
-Issue194RecursiveStructProjector.v 
-Issue270LoopList.v 
-NoNestedBorrows.v 
-Paper.v 
-PoloniusList.v 
-Primitives.v 
-RenameAttribute.v 
+Bitwise.v
+BlanketImpl.v
+Constants.v
+DefaultedMethod.v
+Issue194RecursiveStructProjector.v
+Issue270LoopList.v
+NoNestedBorrows.v
+Paper.v
+PoloniusList.v
+Primitives.v
+RenameAttribute.v
 Traits.v
